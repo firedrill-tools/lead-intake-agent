@@ -1,3 +1,5 @@
+> This example was made for an earlier version of Firedrill and is no longer maintained. Firedrill now tests web apps with AI users: see https://firedrill.run and https://docs.firedrill.run.
+
 # Lead intake agent with Gemini and Pipedream
 
 An authenticated form webhook asks Gemini to route an inbound inquiry to sales, partnerships or review. The service then upserts one contact and posts one team notice. SQLite records the original decision, every model/action attempt, acknowledgements and replay state. Synthetic SQLite actions are the default; an explicitly enabled Pipedream Connect adapter uses development Attio and Slack accounts.
